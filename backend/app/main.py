@@ -15,7 +15,11 @@ configure_logging(settings.log_level)
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
-    await audio_warmup.pregenerate_intro_audio()
+    try:
+        await audio_warmup.pregenerate_intro_audio()
+    except Exception as exc:
+        import logging
+        logging.getLogger(__name__).warning("Audio warmup skipped: %s", exc)
     yield
 
 
