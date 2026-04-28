@@ -1,0 +1,7 @@
+LifeMap AI runs a direct voice conversation to understand your goals, constraints, and preferences, then builds an honest execution roadmap.
+
+Features:
+- Real-time voice intake
+- Contradiction detection
+- Phased milestones and daily schedule
+- Monthly reassessment for plan updates

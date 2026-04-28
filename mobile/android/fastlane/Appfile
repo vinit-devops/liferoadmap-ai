@@ -1,0 +1,2 @@
+json_key_file(ENV["PLAY_STORE_SERVICE_ACCOUNT_JSON"])
+package_name("com.lifemap.ai")

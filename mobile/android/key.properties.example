@@ -1,0 +1,4 @@
+storePassword=
+keyPassword=
+keyAlias=lifemap
+storeFile=../../keystore/lifemap-release.jks

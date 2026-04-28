@@ -1,0 +1,13 @@
+default_platform(:android)
+
+platform :android do
+  desc "Upload production bundle to internal track"
+  lane :internal do
+    upload_to_play_store(
+      track: "internal",
+      aab: "../build/app/outputs/bundle/prodRelease/app-prod-release.aab",
+      json_key: ENV["PLAY_STORE_SERVICE_ACCOUNT_JSON"],
+      package_name: "com.lifemap.ai"
+    )
+  end
+end
